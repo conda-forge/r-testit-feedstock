@@ -1,18 +1,18 @@
-{% set version = "1.1.2" %}
+{% set version = "1.4" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-testit
-  version: '{{ version|replace("-", "_") }}'
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/testit_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/testit/testit_{{ version }}.tar.gz
-  sha256: 6433256444604410850b703c024af88fb48a4f6516f01eef8a9769c8aad4c17a
+  sha256: f0a471938b1f7cfcedb87c8db2b74a3194fb77ea08fe0a240ff2a30be065361a
 
 build:
-  number: 1
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
