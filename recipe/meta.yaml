@@ -3,7 +3,7 @@
 
 package:
   name: r-testit
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6433256444604410850b703c024af88fb48a4f6516f01eef8a9769c8aad4c17a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
